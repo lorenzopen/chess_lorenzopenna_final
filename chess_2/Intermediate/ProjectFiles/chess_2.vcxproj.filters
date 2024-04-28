@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\chess_2.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\chess_2.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\chess_2Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Platforms">
+      <UniqueIdentifier>{ED49A36C-4FD5-37E5-A2AC-E11BEF4F21CF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platforms\HoloLens">
+      <UniqueIdentifier>{28125F47-4973-377C-9D77-EBC3C72EC856}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platforms\HoloLens\Config">
+      <UniqueIdentifier>{D3BF39CB-FA64-39E2-A327-B5021BA69773}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Platforms\HoloLens\Config\HoloLensEngine.ini">
+      <Filter>Platforms\HoloLens\Config</Filter>
+    </None>
+    <Filter Include="Source\chess_2">
+      <UniqueIdentifier>{01D850FE-F03D-3FC5-ADDE-6137CECD85E9}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\chess_2\chess_2.Build.cs">
+      <Filter>Source\chess_2</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\chess_2\chess_2.cpp">
+      <Filter>Source\chess_2</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\chess_2\chess_2.h">
+      <Filter>Source\chess_2</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\chess_2\chess_2GameModeBase.cpp">
+      <Filter>Source\chess_2</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\chess_2\chess_2GameModeBase.h">
+      <Filter>Source\chess_2</Filter>
+    </ClInclude>
+    <Filter Include="Source\chess_2\Private">
+      <UniqueIdentifier>{0BCD510E-884F-3C2C-8077-DC11D5908207}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\chess_2\Private\ChessPiece.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_GameInstance.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_GameMode.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_HumanPlayer.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_PlayerController.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_PlayerInterface.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Chess_RandomPlayer.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\GameField.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyBishop.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyKing.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyKnight.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyPawn.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyQueen.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\MyRook.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\chess_2\Private\Tile.cpp">
+      <Filter>Source\chess_2\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\chess_2\Public">
+      <UniqueIdentifier>{E04B53FA-047C-3978-A6E2-BEBB2B65235C}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\chess_2\Public\ChessPiece.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_GameInstance.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_GameMode.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_HumanPlayer.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_PlayerController.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_PlayerInterface.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Chess_RandomPlayer.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\GameField.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyBishop.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyKing.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyKnight.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyPawn.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyQueen.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\MyRook.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\chess_2\Public\Tile.h">
+      <Filter>Source\chess_2\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
